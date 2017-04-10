@@ -1,4 +1,4 @@
-agora client - setup and update
+-SETUP AND UPDATE-
 
 algorithms often require a complete data-set up-front, but are very fast or have optimal results. these are in contrast to incremental algorithms, which are most efficient when slightly altering a data-set.
 
